@@ -1,7 +1,7 @@
-# MicShield-CPP — Template de proteção para loaders/app C++
+# MicShield-CPP: Template de proteção para loaders/app C++
 
 **Propósito:** exemplo **educacional e legítimo** de como **dificultar** engenharia reversa básica em um app/loader C++.
-Sem técnicas invasivas ou obscuras — apenas **detecção de debug simples**, **checagem de integridade do binário** e **validação de licença** (opcional) via sua **KeyAdmin**.
+Sem técnicas invasivas ou obscuras: apenas **detecção de debug simples**, **checagem de integridade do binário** e **validação de licença** (opcional) via sua **KeyAdmin**.
 
 > Não é bala de prata. É um **exemplo de camadas** para proteger **seu próprio software**. Use de forma ética e dentro das leis.
 
@@ -38,5 +38,5 @@ MicShield-CPP.exe --base https://keyadmin.online --cliente_hash X --software_id 
 > Para produção, considere técnicas mais robustas: assinatura de código, validação com **SHA‑256** via WinCrypt/BCrypt, verificação de assinatura (WinTrust) e **checagens do lado do servidor**.
 
 ## Avisos importantes
-- Este repositório não inclui técnicas de ocultação, kernel, anti‑EDR ou bypass — **isso seria inadequado**.
+- Este repositório não inclui técnicas de ocultação, kernel, anti‑EDR ou bypass. **Isso seria inadequado**.
 - Segurança real = **defesa em camadas** + ameaças modeladas + monitoramento.
